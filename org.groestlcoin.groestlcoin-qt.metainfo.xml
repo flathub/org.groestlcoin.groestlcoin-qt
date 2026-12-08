@@ -1,26 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-
   <id>org.groestlcoin.groestlcoin-qt</id>
   <name>Groestlcoin Core</name>
   <project_license>MIT</project_license>
   <metadata_license>CC0-1.0</metadata_license>
-
   <summary>
     Fully validating Groestlcoin peer-to-peer network node, wallet and GUI
   </summary>
-
   <url type="homepage">
     https://groestlcoin.org/
   </url>
   <url type="bugtracker">
     https://github.com/groestlcoin/groestlcoin/issues/new?title=[flatpak]
   </url>
-
   <launchable type="desktop-id">
     org.groestlcoin.groestlcoin-qt.desktop
   </launchable>
-
   <description>
     <p>
     Groestlcoin Core connects to the Groestlcoin peer-to-peer network to download and
@@ -28,7 +23,6 @@
     graphical user interface.
     </p>
   </description>
-
   <screenshots>
     <screenshot type="default">
       <image type="source">
@@ -36,8 +30,10 @@
       </image>
     </screenshot>
   </screenshots>
-
   <releases>
+    <release date="2026-11-02" version="32.1"/>
+    <release date="2026-04-25" version="31.0"/>
+    <release date="2026-01-11" version="30.2"/>
     <release date="2025-04-30" version="29.0"/>
     <release date="2024-10-04" version="28.0"/>
     <release date="2024-04-29" version="27.0"/>
@@ -52,7 +48,6 @@
     <release date="2020-06-22" version="2.19.1"/>
     <release date="2020-03-22" version="2.18.2"/>
   </releases>
-
   <content_rating type="oars-1.1"/>
   <developer id="org.groestlcoin">
     <name>Groestlcoin Core</name>

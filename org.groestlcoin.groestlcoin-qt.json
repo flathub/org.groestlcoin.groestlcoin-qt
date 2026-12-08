@@ -27,8 +27,8 @@
           "only-arches": [
               "x86_64"
           ],
-          "url": "https://github.com/Groestlcoin/groestlcoin/releases/download/v29.0/groestlcoin-29.0-x86_64-linux-gnu.tar.gz",
-          "sha256": "e0b3e3d96caf908060779c0d9964c777ccc4b7364af54404ff1768e018e56768",
+          "url": "https://github.com/Groestlcoin/groestlcoin/releases/download/v32.1/groestlcoin-32.1-x86_64-linux-gnu.tar.gz",
+          "sha256": "5e3fab5010b102da8c76bbcb882dfc2282813c5757ad24b227fef7b75a60cab7",
           "x-checker-data": {
               "type": "git",
               "tag-pattern": "^v([\\d.]+)$"
@@ -39,8 +39,8 @@
           "only-arches": [
               "aarch64"
           ],
-          "url": "https://github.com/Groestlcoin/groestlcoin/releases/download/v29.0/groestlcoin-29.0-aarch64-linux-gnu.tar.gz",
-          "sha256": "43b67b0945eb63c26bf0106ce3e302d4fe0720900cd8658e84f5d7954899a2a8",
+          "url": "https://github.com/Groestlcoin/groestlcoin/releases/download/v32.1/groestlcoin-32.1-aarch64-linux-gnu.tar.gz",
+          "sha256": "f5e5074970ceb7f0700f37bc511b09cdbd3325af13a83c132ce5a2db8d759f1d",
           "x-checker-data": {
               "type": "git",
               "tag-pattern": "^v([\\d.]+)$"
@@ -52,7 +52,7 @@
       "name": "misc",
       "buildsystem": "simple",
       "build-commands": [
-        "desktop-file-edit --set-key=\"Icon\" --set-value=${FLATPAK_ID} groestlcoin-qt.desktop",
+        "desktop-file-edit --set-icon=${FLATPAK_ID} groestlcoin-qt.desktop",
         "install -Dp -m 644 groestlcoin-qt.desktop /app/share/applications/${FLATPAK_ID}.desktop",
         "install -Dp -m 644 groestlcoin.svg /app/share/icons/hicolor/scalable/apps/org.groestlcoin.groestlcoin-qt.svg",
         "install -Dp -m 644 org.groestlcoin.groestlcoin-qt.metainfo.xml /app/share/metainfo/org.groestlcoin.groestlcoin-qt.metainfo.xml",
